@@ -1,0 +1,30 @@
+# macOS files
+.DS_Store
+
+# Editor temporary files
+*.swp
+*.swo
+.vscode/
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+.azure/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+crash.log
+
+# Python
+.venv/
+__pycache__/
+*.pyc
